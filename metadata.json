@@ -1,0 +1,5 @@
+{
+  "name": "F1 Reaction Time Tracker",
+  "description": "A mini-game to test and track your Formula 1 start reaction times. Improve your reflexes and see your progress over time with detailed metrics and charts.",
+  "requestFramePermissions": []
+}
